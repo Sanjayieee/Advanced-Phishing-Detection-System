@@ -1,0 +1,34 @@
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+.venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+ipynb_checkpoints/
+.ipynb_checkpoints/
+# Virtualenv
+venv/
+.venv/
+# IDEs
+.vscode/
+.idea/
+# Logs
+*.log
+phishing_server.log
+# Models and datasets
+*.pkl
+phishing_model.pkl
+advanced_phishing_model.pkl
+phishing_dataset.csv
+# Environment files
+.env
+environment.yml
+requirements.txt
+# OS files
+.DS_Store
+Thumbs.db
